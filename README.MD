@@ -2,6 +2,8 @@
 
 A fancy logger for Go with a lot of customization — colors, tags, components, file logging, and more. A Go port of [fancy-printer](https://github.com/OguzhanUmutlu/fancy-printer).
 
+![Default tags](./screenshots/tags.png)
+
 ## Installation
 
 ```bash
